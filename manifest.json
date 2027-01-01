@@ -1,12 +1,12 @@
 {
- "version": 2,
+ "version": 3,
  "date": "1 gennaio",
  "notes": [
-  "Attacchi con la katana: clic sinistro, tre di fila fanno la combo",
-  "Il colpo cambia dopo roll, slide, muro, stecca e rampino",
-  "Q: colpo pesante, in aria diventa uno schianto",
-  "Più vai veloce, più fai male",
-  "Sei manichini da colpire nella strada di partenza"
+  "Primi nemici in città: lo sciame e il bruto",
+  "Sciame: se arrivi veloce basta un colpo, e abbatterlo ti cura",
+  "Bruto: diventa rosso e segna a terra dove colpirà",
+  "Roll e airdash schivano i colpi e ti ridanno la tacca di stamina",
+  "Ora hai una barra della vita: a zero riparti dall'inizio"
  ],
  "files": [
   {
@@ -18,10 +18,10 @@
   },
   {
    "path": "ProjectFLY.pck",
-   "sha256": "70020d03dfa239447115c03b66a0eecebc855a456e29d03fc4f3421eea10ced5",
-   "size": 659148,
-   "url": "files/70020d03dfa239447115c03b66a0eecebc855a456e29d03fc4f3421eea10ced5.gz",
-   "packed": 641196
+   "sha256": "5fc2e314b28359b3fbe1330a85e4688b79a071cace1711e61cde6eb9b482b6a7",
+   "size": 811892,
+   "url": "files/5fc2e314b28359b3fbe1330a85e4688b79a071cace1711e61cde6eb9b482b6a7.gz",
+   "packed": 789769
   }
  ],
  "launcher": {
