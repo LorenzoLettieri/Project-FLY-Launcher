@@ -1,12 +1,11 @@
 {
- "version": 3,
+ "version": 4,
  "date": "1 gennaio",
  "notes": [
-  "Primi nemici in città: lo sciame e il bruto",
-  "Sciame: se arrivi veloce basta un colpo, e abbatterlo ti cura",
-  "Bruto: diventa rosso e segna a terra dove colpirà",
-  "Roll e airdash schivano i colpi e ti ridanno la tacca di stamina",
-  "Ora hai una barra della vita: a zero riparti dall'inizio"
+  "Parata: F o tasto laterale del mouse, appena prima dell'impatto",
+  "Parare rompe la postura del nemico",
+  "Postura rotta: colpisci da vicino per un critico da 130 danni",
+  "Anche la carica contro un muro e tanti colpi di fila la rompono"
  ],
  "files": [
   {
@@ -18,10 +17,10 @@
   },
   {
    "path": "ProjectFLY.pck",
-   "sha256": "5fc2e314b28359b3fbe1330a85e4688b79a071cace1711e61cde6eb9b482b6a7",
-   "size": 811892,
-   "url": "files/5fc2e314b28359b3fbe1330a85e4688b79a071cace1711e61cde6eb9b482b6a7.gz",
-   "packed": 789769
+   "sha256": "7b9c5265606df96b6f9ca1b3bd2f71a0da7ec6c4ed235963fe36e492d6a57af0",
+   "size": 842036,
+   "url": "files/7b9c5265606df96b6f9ca1b3bd2f71a0da7ec6c4ed235963fe36e492d6a57af0.gz",
+   "packed": 819666
   }
  ],
  "launcher": {
