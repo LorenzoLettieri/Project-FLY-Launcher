@@ -1,11 +1,10 @@
 {
- "version": 4,
+ "version": 5,
  "date": "1 gennaio",
  "notes": [
-  "Parata: F o tasto laterale del mouse, appena prima dell'impatto",
-  "Parare rompe la postura del nemico",
-  "Postura rotta: colpisci da vicino per un critico da 130 danni",
-  "Anche la carica contro un muro e tanti colpi di fila la rompono"
+  "La parata non stordisce più: riempie un po' la barra della postura del bruto",
+  "Tre parate di fila la rompono e aprono al critico; anche i colpi aiutano",
+  "Se lo lasci respirare la postura si riprende"
  ],
  "files": [
   {
@@ -17,10 +16,10 @@
   },
   {
    "path": "ProjectFLY.pck",
-   "sha256": "7b9c5265606df96b6f9ca1b3bd2f71a0da7ec6c4ed235963fe36e492d6a57af0",
-   "size": 842036,
-   "url": "files/7b9c5265606df96b6f9ca1b3bd2f71a0da7ec6c4ed235963fe36e492d6a57af0.gz",
-   "packed": 819666
+   "sha256": "5bc2f2e9be70be8797a09ff87474c431db51a56cfab57579e2c346660710adb2",
+   "size": 843108,
+   "url": "files/5bc2f2e9be70be8797a09ff87474c431db51a56cfab57579e2c346660710adb2.gz",
+   "packed": 820554
   }
  ],
  "launcher": {
