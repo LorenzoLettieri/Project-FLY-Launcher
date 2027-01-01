@@ -1,12 +1,12 @@
 {
- "version": 1,
+ "version": 2,
  "date": "1 gennaio",
  "notes": [
-  "Prima versione: prova a muoverti per la città",
-  "Corsa verticale: salta contro un muro e tieni avanti",
-  "Shift: rotolata a terra, scatto in aria. C: scivolata",
-  "Appenditi alle stecche rosa per lanciarti lontano",
-  "Tasto T: regola i valori del movimento"
+  "Attacchi con la katana: clic sinistro, tre di fila fanno la combo",
+  "Il colpo cambia dopo roll, slide, muro, stecca e rampino",
+  "Q: colpo pesante, in aria diventa uno schianto",
+  "Più vai veloce, più fai male",
+  "Sei manichini da colpire nella strada di partenza"
  ],
  "files": [
   {
@@ -18,10 +18,10 @@
   },
   {
    "path": "ProjectFLY.pck",
-   "sha256": "0bead5cbb4c1b310de3e03b0cf09387e9eb172c0cd46468c827d8bdb793cf336",
-   "size": 87204,
-   "url": "files/0bead5cbb4c1b310de3e03b0cf09387e9eb172c0cd46468c827d8bdb793cf336.gz",
-   "packed": 79516
+   "sha256": "70020d03dfa239447115c03b66a0eecebc855a456e29d03fc4f3421eea10ced5",
+   "size": 659148,
+   "url": "files/70020d03dfa239447115c03b66a0eecebc855a456e29d03fc4f3421eea10ced5.gz",
+   "packed": 641196
   }
  ],
  "launcher": {
