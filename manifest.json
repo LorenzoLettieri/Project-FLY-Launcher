@@ -1,0 +1,34 @@
+{
+ "version": 1,
+ "date": "1 gennaio",
+ "notes": [
+  "Prima versione: prova a muoverti per la città",
+  "Corsa verticale: salta contro un muro e tieni avanti",
+  "Shift: rotolata a terra, scatto in aria. C: scivolata",
+  "Appenditi alle stecche rosa per lanciarti lontano",
+  "Tasto T: regola i valori del movimento"
+ ],
+ "files": [
+  {
+   "path": "ProjectFLY.exe",
+   "sha256": "582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb",
+   "size": 104544768,
+   "url": "files/582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb.gz",
+   "packed": 37345133
+  },
+  {
+   "path": "ProjectFLY.pck",
+   "sha256": "0bead5cbb4c1b310de3e03b0cf09387e9eb172c0cd46468c827d8bdb793cf336",
+   "size": 87204,
+   "url": "files/0bead5cbb4c1b310de3e03b0cf09387e9eb172c0cd46468c827d8bdb793cf336.gz",
+   "packed": 79516
+  }
+ ],
+ "launcher": {
+  "version": 1,
+  "sha256": "7916dfc6d2e87a152f97062c223fdd054846b035a0805c692246bceecc04c7a3",
+  "size": 7055872,
+  "url": "files/7916dfc6d2e87a152f97062c223fdd054846b035a0805c692246bceecc04c7a3.gz",
+  "packed": 2960331
+ }
+}
