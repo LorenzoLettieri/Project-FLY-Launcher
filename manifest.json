@@ -25,10 +25,10 @@
   }
  ],
  "launcher": {
-  "version": 1,
-  "sha256": "7916dfc6d2e87a152f97062c223fdd054846b035a0805c692246bceecc04c7a3",
-  "size": 7055872,
-  "url": "files/7916dfc6d2e87a152f97062c223fdd054846b035a0805c692246bceecc04c7a3.gz",
-  "packed": 2960331
+  "version": 2,
+  "sha256": "25dc63bd8191c8a173afbe1c5d2d6f2ce5d0f28b533e367a2bbce83bf880f43d",
+  "size": 7320064,
+  "url": "files/25dc63bd8191c8a173afbe1c5d2d6f2ce5d0f28b533e367a2bbce83bf880f43d.gz",
+  "packed": 3068638
  }
 }
