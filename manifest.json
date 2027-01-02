@@ -1,10 +1,12 @@
 {
- "version": 5,
- "date": "1 gennaio",
+ "version": 6,
+ "date": "2 gennaio",
  "notes": [
-  "La parata non stordisce più: riempie un po' la barra della postura del bruto",
-  "Tre parate di fila la rompono e aprono al critico; anche i colpi aiutano",
-  "Se lo lasci respirare la postura si riprende"
+  "Il bruto attacca in sequenze da 2 a 5 colpi, da parare a ritmo",
+  "F a tempo para, F tenuto blocca: ma bloccare riempie la tua postura",
+  "Quando il bruto si illumina di azzurro è in guardia: fermati o usa il colpo pesante",
+  "Nel duello i tuoi colpi pesano di più e ti impegnano",
+  "Primi suoni, e ogni impatto si sente"
  ],
  "files": [
   {
@@ -16,10 +18,10 @@
   },
   {
    "path": "ProjectFLY.pck",
-   "sha256": "5bc2f2e9be70be8797a09ff87474c431db51a56cfab57579e2c346660710adb2",
-   "size": 843108,
-   "url": "files/5bc2f2e9be70be8797a09ff87474c431db51a56cfab57579e2c346660710adb2.gz",
-   "packed": 820554
+   "sha256": "fe5e0c4416b80bfcd99d6b10f6d1a41111b77acf3f5bdba22ea718c25ba76320",
+   "size": 962020,
+   "url": "files/fe5e0c4416b80bfcd99d6b10f6d1a41111b77acf3f5bdba22ea718c25ba76320.gz",
+   "packed": 922334
   }
  ],
  "launcher": {
