@@ -1,12 +1,12 @@
 {
- "version": 6,
+ "version": 7,
  "date": "2 gennaio",
  "notes": [
-  "Il bruto attacca in sequenze da 2 a 5 colpi, da parare a ritmo",
-  "F a tempo para, F tenuto blocca: ma bloccare riempie la tua postura",
-  "Quando il bruto si illumina di azzurro è in guardia: fermati o usa il colpo pesante",
-  "Nel duello i tuoi colpi pesano di più e ti impegnano",
-  "Primi suoni, e ogni impatto si sente"
+  "Tre abilità per la katana, sui tasti 1, 2 e 3",
+  "1, dash tagliente: attraversi i nemici e i tagli esplodono quando ti fermi",
+  "2, fendente lungo: premi di nuovo quando gli anelli si toccano per il colpo perfetto",
+  "3, rinfodero: la prossima parata a tempo diventa un contrattacco",
+  "Ricariche e danni si regolano con T"
  ],
  "files": [
   {
@@ -18,10 +18,10 @@
   },
   {
    "path": "ProjectFLY.pck",
-   "sha256": "fe5e0c4416b80bfcd99d6b10f6d1a41111b77acf3f5bdba22ea718c25ba76320",
-   "size": 962020,
-   "url": "files/fe5e0c4416b80bfcd99d6b10f6d1a41111b77acf3f5bdba22ea718c25ba76320.gz",
-   "packed": 922334
+   "sha256": "fe14e782092f9d0f0cb935370499bbc999919972d003f1e28bcc29b29cd3b57b",
+   "size": 1051000,
+   "url": "files/fe14e782092f9d0f0cb935370499bbc999919972d003f1e28bcc29b29cd3b57b.gz",
+   "packed": 1000799
   }
  ],
  "launcher": {
